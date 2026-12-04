@@ -41,3 +41,12 @@ gene_limpo = gene_tnfr1.replace("\n", "")
 # 4. Buscamos a posição (adicionamos +1 pois o Python começa a contar do 0)
 posicao = gene_limpo.find(alvo) + 1
 print(posicao)
+
+# 5. calculamos o tamanho do gene
+tamanho_alvo = len (alvo)
+
+# 6. Calculamos a posição final do alvo
+posicao_final = posicao + tamanho_alvo 
+
+#7. Imprime o resultado final
+print("a posição final do anelamento é:", posicao_final)
